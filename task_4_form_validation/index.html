@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CodeCraft Solutions provides web development, UI/UX design and technology consulting for growing businesses.">
+
+    <title>CodeCraft Solutions</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="#home" class="logo">
+            <img src="assets/CodeCraft_Solution_Logo.webp" alt="CodeCraft solutions logo" 
+                 width="2048" height="1117" fetchpriority="high">
+        </a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+           <div class="hero-content"> 
+            <h1>Smart Digital Solutions for Growing Businesses</h1>
+            <p>We build websites and digital experiences that solve real business problems</p>
+            <a href="#services" class="button">Explore Our Services</a>
+           </div>
+           <div class="hero-image">
+             <img src="assets/hero_image_.webp" alt="Technology team creating digital solutions for business growth" width="1200" height="670">
+           </div>
+        </section>
+
+        <section id="services" class="services">
+            <h2>Services</h2>
+            <div class="services-grid">
+                <article class="services-card">
+                    <h3>Web development</h3>
+                    <p>We create responsive and user-friendly websites that help
+                       businesses build a strong online presence.
+                    </p>
+                    <button class="styling-class js-details-button" 
+                    type="button"  aria-expanded="false"
+                     aria-controls="web-development-details">Read more</button>
+                    <div class="services-details"
+                         id="web-development-details">
+                        <h4>What it includes:</h4>
+                        <p>Responsive business websites, landing pages, website redesign, and performance improvements.</p>
+                        <h4>Who it is suitable for:</h4>
+                        <p>Startups, small businesses, and professionals who need a strong online presence.</p>
+                        <h4>Customer benefit:</h4>
+                        <p>A fast, mobile-friendly website that clearly presents the business and makes it easier for visitors to contact the company.</p>
+                        <h4>Example outcome:</h4>
+                        <p>A business receives a responsive website that works smoothly across mobile, tablet, and desktop screens.</p>
+                        
+                    </div>
+                </article>   
+                <article class="services-card">
+                    <h3>UI/UX Design</h3>
+                    <p> We design accessible and user-centred interfaces that make
+                        digital products simple and enjoyable to use.
+                    </p>
+                    <button class="styling-class js-details-button" 
+                            type="button"  aria-expanded="false"
+                            aria-controls="ui-ux-details">Read more</button>
+                    <div class="services-details" id="ui-ux-details">
+                        <h4>What it includes:</h4>
+                        <p>User research, wireframes, interface design, usability improvements, and responsive screen layouts.</p>
+                        <h4>Who it is suitable for:</h4>
+                        <p>Startups, businesses, and product teams that want their websites or applications to be easier and more enjoyable to use.</p>
+                        <h4>Customer benefit:</h4>
+                        <p>A clear and user-friendly interface that helps visitors understand the product, complete tasks easily, and stay engaged.</p>
+                        <h4>Example outcome:</h4>
+                        <p>A business receives a redesigned interface with improved navigation, clearer content, and a smoother experience across different screen sizes.</p>
+                    </div>
+                </article>
+                <article class="services-card">    
+                    <h3>Technology Consulting</h3>
+                    <p> We help businesses choose practical technology solutions
+                        that match their goals and challenges.
+                    </p>
+                    <button class="styling-class js-details-button"
+                            type="button"  aria-expanded="false"
+                            aria-controls="technology-consulting-details">Read more</button>
+                    <div class="services-details" id="technology-consulting-details">
+                        <h4>What it includes:</h4>
+                        <p>Technology assessment, solution planning, software recommendations, process improvement, and implementation guidance.</p>
+                        <h4>Who it is suitable for:</h4>
+                        <p>Startups and growing businesses that need help choosing suitable technologies or improving their current digital systems.</p>
+                        <h4>Customer benefit:</h4>
+                        <p>Clearer technology decisions, reduced unnecessary costs, and solutions that better match the company’s goals and challenges.</p>
+                        <h4>Example outcome:</h4>
+                        <p>A business receives a practical technology plan showing which tools to use, what to improve first, and how to implement the solution step by step.</p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <section id="about" class="about">
+            <h2>About</h2>
+             <p>
+                CodeCraft Solutions helps growing businesses solve digital
+        challenges through modern websites, user-friendly design and
+        practical technology guidance. We focus on understanding real
+        business problems and creating simple, reliable solutions.
+            </p>
+        </section>
+      <section class="inquiry-section">    
+        <form class="form" novalidate>
+            <h2>Project Inquiry Form</h2>
+        <div class="form-group">    
+            <label for="username">Full Name</label>
+            <input type="text" id="username" name="fullName" aria-describedby="name-error" required placeholder="Enter your full name">
+            <small id="name-error" class="error-message"></small>
+        </div>
+        <div class="form-group">
+        <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" aria-describedby="email-error" required placeholder="Enter your Email"> 
+            <small id="email-error" class="error-message"></small>
+        </div>
+        <div class="form-group">
+        <label for="service">Required Service</label>
+            <select id="service" name="service" required aria-describedby="service-error"> 
+               <option value="" selected disabled>Select a service</option>
+               <option value="Web Development">Web Development</option>
+               <option value="UI/UX Design">UI/UX Design</option>
+               <option value="Technology Consulting">Technology Consulting</option>
+            </select>       
+            <small id="service-error" class="error-message"></small>
+        </div>
+        <div class="form-group">    
+        <label for="description">Project Description</label>
+            <textarea id="description" name="description" rows="5" cols="45" aria-describedby="description-error" required placeholder="Enter project description here..."></textarea>   
+            <small id="description-error" class="error-message"></small>
+        </div>
+        <div class="form-group">
+        <button class="styling-class js-submit-button"
+                type="submit">Submit</button> 
+           <p class="form-status" aria-live="polite"></p>        
+         </div>
+        </form>
+      </section> 
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <h2>Contact Us</h2>
+
+        <address>
+            <p>
+                Email:
+                <a href="mailto:info@codecraft.com">
+                    info@codecraft.com
+                </a>
+
+            </p>
+            <p>
+                Phone:
+                <a href="tel:+923001234567">
+                    +92300 1234567
+                </a>
+
+            </p>
+            <p>Karachi, Pakistan</p>
+        </address>
+
+        <p>&copy; 2026 CodeCraft Solutions. All rights reserved.</p>
+
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
